@@ -1,0 +1,79 @@
+/* Contenedor principal para centrar el login */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  font-family: Arial, sans-serif;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-weight: 300;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+/* Estilo de los inputs */
+.input-group {
+  position: relative;
+  margin-bottom: 1.2rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 50px; 
+  background-color: rgba(255, 255, 255, 0.2); 
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #fffffe
+}
+
+.sign-in-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 50px;
+}
+
+.form-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;         
+  margin-top: 1.5rem;
+  align-items: center;
+}
+.register-text {
+  color: #fffffe;
+  opacity: 0.9;
+}
+
+.register-text a {
+  color: #7f5af0; 
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.forgot-password {
+  color: white;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}

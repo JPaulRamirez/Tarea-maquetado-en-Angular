@@ -1,0 +1,102 @@
+.sobre-mi-container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+.perfil-seccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px; 
+}
+
+.texto-columna {
+  width: 60%;
+  padding-right: 40px;
+  color: #fffffe; 
+}
+
+.texto-columna h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-bottom: 20px;
+  
+}
+
+.texto-columna .introduccion {
+  margin-bottom: 15px;
+}
+
+.texto-columna p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  font-size: 1.2rem;
+}
+
+.foto-columna {
+  width: 35%;
+  display: flex;
+  justify-content: center;
+}
+
+.foto-perfil {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px; 
+  object-fit: cover; 
+}
+
+
+.habilidades-seccion {
+  width: 100%;
+  margin-top: 40px;
+}
+
+.habilidades-seccion h2 {
+  color: white;
+  font-size: 2rem;
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.habilidades-grid {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px;           
+  justify-content: center; 
+}
+
+
+.habilidad-card {
+  background-color: #33363f; 
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  flex: 1 1 200px;      
+  max-width: 300px;    
+  transition: transform 0.3s ease; 
+}
+
+.habilidad-card:hover {
+  transform: translateY(-5px);
+  background-color: #3e424d; 
+}
+
+.habilidad-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.habilidad-card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin: 0;
+}
+.habilidad-card .icono {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
